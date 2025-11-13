@@ -25,4 +25,4 @@ Users should be able to:
 ## 🔗 Links
 
 - **Solution URL:** [Frontend Mentor Solution](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ)
-- **Live Site URL:** [GitHub Pages]()
+- **Live Site URL:** [GitHub Pages](https://abdinur99.github.io/social-links-profile/)
